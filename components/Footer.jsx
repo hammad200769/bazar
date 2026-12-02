@@ -13,7 +13,7 @@ export default function Footer() {
         </div>
       </div>
       <hr />
-      <p className="copyright">© {new Date().getFullYear()} BAZAR, All rights reserved</p>
+      <p className="copyright">© 2026 BAZAR, All rights reserved</p>
     </footer>
   );
 }
